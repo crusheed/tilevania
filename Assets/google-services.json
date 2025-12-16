@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "364190300640",
+    "firebase_url": "https://tilevania-b510f-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "tilevania-b510f",
+    "storage_bucket": "tilevania-b510f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364190300640:android:57a8721864f3ca10d8d385",
+        "android_client_info": {
+          "package_name": "com.crushed.tilevania"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5Hss_bL_vZBwgFHOgua4QAcjJWnZ4crI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

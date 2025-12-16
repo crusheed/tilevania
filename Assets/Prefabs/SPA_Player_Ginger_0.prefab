@@ -164,7 +164,7 @@ Rigidbody2D:
   m_Mass: 1.64
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 2.16
+  m_GravityScale: 3.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -255,11 +255,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc61ce80bf55541459674e7532588aaf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 9.55
-  jumpSpeed: 15
+  moveSpeed: 6
+  jumpSpeed: 20
+  maxJumps: 2
+  dashSpeed: 20
+  dashDuration: 0.2
+  dashCooldown: 1
+  shootSpeed: 6.24
   deathJumpForce: 10
   deathPushForce: 5
-  shootSpeed: 6.24
 --- !u!61 &6732362722334375067
 BoxCollider2D:
   m_ObjectHideFlags: 0
